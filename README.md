@@ -5,7 +5,8 @@ China grows more grapes than Italy and France put together. In 1980 it grew almo
 - **China passed Italy in 2010** and has led the world every year since. It grew 17 million tonnes in 2024.
 - **France's 2024 harvest was its smallest since at least 1961:** 4.7 million tonnes, down from 12.5 million in 1973.
 - **France, Italy and Spain have pulled up half their vines since 1961.** That is 2.5 million hectares, an area bigger than Wales.
-- **China now has more land under vines than France.**
+- **China eats its grapes rather than drinking them.** About [five in six are table grapes](https://www.oiv.int/sites/default/files/documents/OIV_Statistical_Brief-Wine_Table_Grapes_and_Dried_Grapes_in_2024.pdf).
+- **Spain has the most vineyard land in the world,** yet China grows three times as many grapes.
 - **India went from 70,000 tonnes in 1961 to 3.9 million.**
 
 ## Data

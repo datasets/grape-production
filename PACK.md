@@ -4,7 +4,7 @@ url: https://datahub.io/core/grape-production
 image: chart.png
 alt: Line chart of grapes harvested in China, Italy and France, 1961 to 2024. China rises from almost nothing in 1980 to 17 million tonnes. Italy falls from 13 million tonnes in 1980 to 8 million and France from 10 million to 5 million. Source, FAO.
 utm_campaign: grape_production
-factcheck: PENDING
+factcheck: independent agent, 27 December 2026
 ---
 
 # Promotion pack: grape-production
